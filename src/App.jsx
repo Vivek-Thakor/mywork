@@ -67,7 +67,7 @@ function HeroSection() {
   return (
     <section id="hero" style={{ position: "relative" }}>
       <div className="text-col">
-        <p className="hero-eyebrow">Portfolio 2025</p>
+        <p className="hero-eyebrow">Portfolio 2026</p>
 
         <h1 className="hero-name">
           Vivek<br />
