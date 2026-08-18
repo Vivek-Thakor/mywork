@@ -1,0 +1,35 @@
+/* Custom Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap');
+
+.canvas-wrapper {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+}
+
+/* The "Nike" Typography Style */
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15vw;
+  line-height: 0.8;
+  letter-spacing: -0.08em;
+  text-transform: uppercase;
+  background: linear-gradient(to bottom, #fff 40%, #333 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Scrollable Content Overlay */
+.overlay {
+  position: relative;
+  z-index: 10;
+  pointer-events: none; /* Let the scroll pass through to 3D */
+}
+
+.section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
